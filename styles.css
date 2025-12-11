@@ -1,0 +1,76 @@
+/* Reset dasar */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Layout utama */
+body {
+  background: #f4f4f4;
+  display: flex;
+  justify-content: center;
+  padding: 40px;
+}
+
+main {
+  background: #ffffff;
+  padding: 30px;
+  width: 360px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+/* Judul */
+main h1 {
+  margin-bottom: 20px;
+  font-size: 22px;
+  font-weight: 600;
+}
+
+/* Hasil (change-due) */
+#change-due {
+  min-height: 40px;
+  padding: 10px;
+  margin-bottom: 20px;
+  background: #e8f0fe;
+  border-radius: 6px;
+  color: #1a237e;
+  font-weight: 600;
+  font-size: 15px;
+}
+
+/* Input uang */
+#cash {
+  width: 100%;
+  padding: 12px;
+  border: 2px solid #ddd;
+  border-radius: 6px;
+  margin-bottom: 15px;
+  font-size: 16px;
+  outline: none;
+  transition: border 0.2s;
+}
+
+#cash:focus {
+  border: 2px solid #4285f4;
+}
+
+/* Tombol */
+#purchase-btn {
+  width: 100%;
+  padding: 12px;
+  background: #4285f4;
+  color: #fff;
+  font-size: 16px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+#purchase-btn:hover {
+  background: #3367d6;
+}
